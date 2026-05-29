@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 8
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee32be065048fbe4fb035dd9a39fc324, type: 3}
+  m_Name: Scenario
+  m_EditorClassIdentifier: 
+  dialogues:
+  - name: "\uC774\uB984"
+    description: "\uC624\uC870\uC544~~"
+    characterType: 1
+    faceType: 1
+    BGM: 
+  - name: 1
+    description: "\uC0AC\uC6B4\uB4DC1~~"
+    characterType: 1
+    faceType: 2
+    BGM: Sound01_pharm
+  - name: 2e
+    description: "\uC624\uC624~~"
+    characterType: 1
+    faceType: 3
+    BGM: 
+  - name: 3
+    description: "\uC0AC\uC6B4\uB4DC2~~"
+    characterType: 1
+    faceType: 1
+    BGM: Stop
+  - name: 4
+    description: "\u3139\u3139~~"
+    characterType: 1
+    faceType: 1
+    BGM: 
+  - name: 55
+    description: "\uB300\uBC15~~"
+    characterType: 2
+    faceType: 1
+    BGM: 
+  - name: name
+    description: "\uB300\uD654~~"
+    characterType: 2
+    faceType: 1
+    BGM: 
+  - name: name
+    description: "\uC0AC\uC6B4\uB4DC1~~"
+    characterType: 2
+    faceType: 2
+    BGM: Sound02_witch
+  - name: name
+    description: "\uC74C/.//~~"
+    characterType: 2
+    faceType: 1
+    BGM: 
+  - name: name
+    description: "\uB300\uD654~~"
+    characterType: 2
+    faceType: 1
+    BGM: 
+  - name: name
+    description: "\uD5C9!!!!~~"
+    characterType: 2
+    faceType: 2
+    BGM: 
+  - name: name
+    description: "\uC0AC\uC6B4\uB4DC2~~"
+    characterType: 2
+    faceType: 1
+    BGM: Stop
+  - name: name
+    description: "\uB300\uD654~~"
+    characterType: 1
+    faceType: 1
+    BGM: 
+  - name: name
+    description: "\uB300\uD654~~"
+    characterType: 1
+    faceType: 2
+    BGM: 

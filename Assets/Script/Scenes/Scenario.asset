@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d6b3297bbc1ab647a726d231d21156d, type: 3}
+  m_Name: Scenario
+  m_EditorClassIdentifier: 
+  dialogues:
+  - name: Name
+    description: "\uBC30\uAC00 \uACE0\uD504\uB2E4."
+    characterType: 1
+    faceType: 1
+  - name: Name 1
+    description: "\uC810\uC2EC\uC744 \uBB50\uBA39\uC9C0"
+    characterType: 2
+    faceType: 3
+  - name: Name 2
+    description: "\uAD6D\uBC25\uC774 \uC88B\uACA0\uAD6C\uB098!"
+    characterType: 1
+    faceType: 2
